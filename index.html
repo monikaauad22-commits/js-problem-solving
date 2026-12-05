@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Assignment</title>
+</head>
+
+<body>
+    <h1>JS Assignment</h1>
+    <p>Results appear below:</p>
+    <pre id="output"></pre>
+
+    <script>
+        const output = document.getElementById("output");
+        const originalLog = console.log;
+        console.log = function (...args) {
+            originalLog.apply(console, args);
+            output.textContent += args.join(" ") + "\n";
+        };
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
